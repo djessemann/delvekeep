@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Delvekeep — a small fortress about a single hill</title>
+    <meta name="description" content="A small ASCII fortress game about a single hill. Seven dwarves dig in, get drunk, make things, and hold the hill. A simplified homage to Dwarf Fortress, built for touch. 16 colors, CP437 glyphs, offline." />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Delvekeep" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+
+    <!-- Social share / Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Delvekeep" />
+    <meta property="og:description" content="A small ASCII fortress game about a single hill. A touch homage to Dwarf Fortress — 16 colors, CP437 glyphs, offline." />
+    <meta property="og:image" content="https://djessemann.github.io/delvekeep/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://djessemann.github.io/delvekeep/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Delvekeep" />
+    <meta name="twitter:description" content="A small ASCII fortress game about a single hill. Strike the earth." />
+    <meta name="twitter:image" content="https://djessemann.github.io/delvekeep/social.png" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="term"></canvas>
+
+      <div id="topbar" class="panel">
+        <span id="date">Spring 1, Year 1</span>
+        <span class="sep">│</span>
+        <button class="tbtn" data-speed="0" title="Pause">⏸</button>
+        <button class="tbtn on" data-speed="1">1×</button>
+        <button class="tbtn" data-speed="2">2×</button>
+        <button class="tbtn" data-speed="3">3×</button>
+        <span class="sep">│</span>
+        <button class="tbtn" id="skip" title="Skip to next event">»event</button>
+        <span class="sep">│</span>
+        <span id="pop">☺7</span>
+      </div>
+
+      <div id="zrail" class="panel"></div>
+
+      <div id="toastwrap"></div>
+
+      <div id="toolwrap">
+        <div id="submenu"></div>
+        <div id="toolbar" class="panel"></div>
+      </div>
+
+      <div id="sheet" class="hidden">
+        <div id="sheet-tabs"></div>
+        <div id="sheet-body"></div>
+        <button id="sheet-close" class="tbtn">▼ close</button>
+      </div>
+
+      <div id="inspect" class="hidden"></div>
+
+      <div id="preview" class="hidden"><span id="preview-count"></span></div>
+
+      <div id="chronicle" class="hidden"><pre id="chronicle-text"></pre><button id="chronicle-close" class="bigbtn">New Fortress</button></div>
+
+      <div id="splash">
+        <pre id="splash-art"></pre>
+        <div id="splash-sub">A small fortress about a single hill.</div>
+        <button id="start" class="bigbtn">STRIKE THE EARTH</button>
+        <div id="splash-tip">Drag <b>DIG</b> over the rock face. Use <b>STAIRS</b> to carve downward.<br/>Two fingers to pan, pinch to zoom, long-press to inspect.</div>
+        <div id="splash-credit"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
